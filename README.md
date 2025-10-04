@@ -1,93 +1,48 @@
----
-title: AI PowerPoint Generator
-emoji: �
-colorFrom: blue
-colorTo: purple
-sdk: gradio
-sdk_version: 4.0.0
-app_file: app.py
-pinned: false
+# 🎨 AI Image Generator ⚡  
+**Transform your imagination into stunning AI visuals**  
+*A futuristic, modern, and creative image generation app powered by Stable Diffusion & Hugging Face.*
+
 ---
 
-# � AI PowerPoint Generator
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hari7261/assets/main/ai-gen-header.gif" width="90%" alt="AI Image Generator Banner"/>
+</p>
 
-Create complete professional presentations automatically with AI-generated content and images!
+---
 
-## ✨ Features
+## 🚀 Features
 
-- **AI-Powered Content Generation**: Automatically creates slide titles, bullet points, and content structure
-- **AI Image Generation**: Generates relevant, professional images for each slide using Stable Diffusion XL
-- **Multiple Presentation Styles**: Choose from Professional, Creative, Educational, Business, or Technical styles
-- **Customizable**: Select 3-15 slides based on your needs
-- **Professional Layouts**: Clean, modern slide designs with proper formatting
-- **Download Ready**: Get a fully formatted .pptx file ready to use or customize
+✨ **Next-Gen Design** — Modern, glassmorphic UI built with Gradio  
+🤖 **Multiple AI Models** — Choose from Stable Diffusion XL, Realistic Vision, Dreamlike Photoreal, and more  
+💡 **Smart Prompts** — Generate creative random prompts with one click  
+🎨 **Custom Styles** — Add positive and negative prompts for perfect control  
+💾 **Auto-Save** — Each generated image is automatically saved for you  
+📱 **Fully Responsive** — Optimized for desktop and mobile  
+🪄 **Elegant Animations** — Smooth transitions and futuristic CSS design  
 
-## 🚀 How to Use
+---
 
-1. **Enter Topic**: Describe what your presentation should be about
-2. **Configure Settings**:
-   - Choose number of slides (3-15)
-   - Select presentation style
-   - Toggle AI-generated images on/off
-3. **Generate**: Click "Generate Presentation" and wait
-4. **Download**: Get your PowerPoint file and start presenting!
+## 🧠 Models Supported
 
-## 📊 Example Topics
+| Model | Description |
+|:------|:-------------|
+| **Stable Diffusion XL** | Ultra high-quality 8K generation |
+| **Stable Diffusion 2.1** | Balanced, fast, and reliable |
+| **Realistic Vision** | Hyper-realistic photography-style images |
+| **Dreamlike Photoreal 2.0** | Soft, cinematic, and ethereal tones |
 
-- Artificial Intelligence in Healthcare
-- Climate Change Solutions
-- Digital Marketing Strategy 2024
-- Machine Learning Fundamentals
-- Project Management Best Practices
-- Cybersecurity Trends
-- Renewable Energy Technologies
+---
 
-## ⏱️ Generation Time
+## ⚙️ Installation & Setup
 
-- **Without Images**: ~10-20 seconds
-- **With Images**: ~30-60 seconds (varies with number of slides)
+### 🧩 1. Clone the Repository
+```bash
+git clone https://github.com/hari7261/ai-image-generator.git
+cd ai-image-generator
 
-## 🛠️ Technology Stack
+```
 
-- **Content Generation**: Mistral AI (Mixtral-8x7B)
-- **Image Generation**: Stable Diffusion XL
-- **Presentation Creation**: python-pptx
-- **UI Framework**: Gradio
-- **APIs**: Hugging Face Inference API
+<p align="center"> <img src="https://raw.githubusercontent.com/hari7261/assets/main/ai-gen-preview.gif" width="80%" alt="AI Generator Demo Preview"/> </p>
 
-## 📝 Setup Instructions
 
-After creating this Space, you need to add your Hugging Face token:
-
-1. Go to your Space settings
-2. Click on "Settings" → "Repository secrets"
-3. Add a new secret:
-   - **Name**: `HF_TOKEN`
-   - **Value**: Your Hugging Face token (get it from https://huggingface.co/settings/tokens)
-4. Save and restart the Space
-
-## 💡 Tips for Best Results
-
-- **Be Specific**: More detailed topics generate better content
-- **Optimal Slides**: 5-10 slides work best for most topics
-- **Image Quality**: Enable images for more engaging presentations
-- **Style Match**: Choose a style that fits your audience
-
-## 🎨 What Gets Generated
-
-Each presentation includes:
-- **Title Slide**: With topic and creation date
-- **Content Slides**: With titles, bullet points, and optional images
-- **Professional Formatting**: Colors, fonts, and layouts
-- **Smart Layout**: Two-column design when images are included
-
-## 🔧 Customization
-
-After downloading, you can:
-- Edit text in PowerPoint
-- Replace or adjust images
-- Change colors and themes
-- Add your own branding
-- Rearrange slides
-
-Enjoy creating AI-powered presentations! 🚀
+<p align="center"> <img src="https://raw.githubusercontent.com/hari7261/assets/main/footer-wave.svg" width="100%" alt="Futuristic Footer Wave"/> </p> <p align="center"> <b>🚀 Created with ❤️ by <a href="https://github.com/hari7261">Hari</a></b><br/> <i>"Dream it. Describe it. Generate it."</i> </p>
